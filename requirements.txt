@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+nltk
+scikit-learn
+sqlalchemy
+pymysql
+joblib
+pandas
+cx_Oracle
+sqlalchemy
